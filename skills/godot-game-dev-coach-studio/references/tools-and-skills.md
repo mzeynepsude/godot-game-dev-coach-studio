@@ -53,6 +53,7 @@ A reminder, not a limit: names change, and what is installed decides.
 
 | Moment | Suggest |
 | :--- | :--- |
+| Exploring fresh/different ideas, stress-testing a GDD/mechanic, or unsure between major design vs. code-architecture choices | read [ideation-and-decisions.md](./ideation-and-decisions.md) (`bmad-brainstorming`, `grill-me`, `llm-council` for game/design decisions, or `council` for code/architecture — optional, pick one) |
 | The look is undecided, before making many assets | one style skill: `lowpoly-style`, `stylized-style`, `hand-painted-style`, `fantasy-worlds` |
 | Greybox is fun, real 3D models are needed | `blender-director` to plan; then `prop-artist`, `environment-artist`, `vegetation-artist`, `creature-artist` or `character-artist` |
 | A model needs to move | `rigging`, then `animation` (both in Blender); `godot-animation` to play it in the game |
