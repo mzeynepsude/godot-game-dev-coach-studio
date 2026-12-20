@@ -8,6 +8,23 @@ models, or deciding where studio documents live.
 > Name each repository, say what it does and what it can run on the computer,
 > and get explicit confirmation before installing.
 
+## What works in Antigravity vs. Claude Code
+
+Do **not** treat this add-on as Claude Code–only. Basic Godot 4 coding/scene
+skills (`godot-gdscript-patterns`, `godot-nodes-scenes`, `godot-signals-groups`,
+`godot-physics`, `godot-animation`, `godot-resources`, `godot-ui-control`,
+`game-feel`) belong in the core coach; external 3D, music, asset, testing, and
+studio workflows live here:
+
+| Tool / Workflow | Antigravity | Claude Code | Notes |
+| :--- | :---: | :---: | :--- |
+| **MCP for Blender (`ahujasid/mcp-for-blender`) + `blender-skills`** | ✅ | ✅ | Antigravity uses `mcp_config.json`; Claude Code uses `claude mcp add` |
+| **ACE-Step 1.5 (music)** | ✅ | ✅ | Standalone local web UI or `acemusic.ai` |
+| **`godogen`, `pixelfx`, `Playwright`** | ✅ | ✅ | Works in both tools |
+| **Conductor orchestration** | ✅ | ✅ | Routes to installed skills/agents in either tool |
+| **Claude Code Game Studios (CCGS)** | ⚠️ Light | ✅ Full | Template & hooks run in Claude Code; Antigravity uses light stand-in mode |
+| **`GodotPrompter`** | ❌ | ✅ | Claude Code plugin marketplace only |
+
 ## Check the hardware first
 
 Run `nvidia-smi` to see the GPU and its VRAM before suggesting any local AI
@@ -23,7 +40,7 @@ Offer these only when the game actually needs them:
 | :--- | :--- | :--- |
 | Studio workflow | `Donchitos/Claude-Code-Game-Studios` | A project template, not a plugin: `git clone https://github.com/Donchitos/Claude-Code-Game-Studios.git <game-folder>`, open Claude Code **in that folder**, run `/setup-engine godot <version>`, then `/start`. Needs Python 3, and Git Bash on Windows for its hooks. For multi-month or team games; overkill for jams. |
 | Engine traps & asset generation | `htdt/godogen` | Skills `engine-guide` and `asset-gen`: `npx skills add htdt/godogen`. Paid generation uses the user's own API keys as environment variables. |
-| 3D modeling in Blender | `ahujasid/blender-mcp` (MCP for Blender) | Needs Blender installed (the Steam copy works; do not install a second one). Claude Code: `claude mcp add blender uvx mcp-for-blender`, then `uvx mcp-for-blender install-addon`; in Blender press `N` → **MCP for Blender** → **Start MCP Server**. Free models from Poly Haven, Sketchfab and Poly Pizza; AI-generated models through Meshy, Tripo or Hyper3D (API key or credits). |
+| 3D modeling in Blender | `ahujasid/mcp-for-blender` (MCP for Blender) | Needs Blender installed (the Steam copy works; do not install a second one). **Install Blender addon:** `uvx mcp-for-blender install-addon`, then in Blender press `N` → **MCP for Blender** → **Start MCP Server**. **Claude Code:** `claude mcp add blender uvx mcp-for-blender`. **Antigravity:** show the user this entry for their `mcp_config.json` (ask before editing): `{"mcpServers": {"blender": {"command": "uvx", "args": ["mcp-for-blender"]}}}`. Free models from Poly Haven, Sketchfab and Poly Pizza; AI-generated models through Meshy, Tripo or Hyper3D (API key or credits). |
 | Blender pipeline skills | `arjun988/blender-skills` | 95 skills under `.claude/skills/`; copy only what the game needs (e.g. `references`, `blender-director`, `fantasy-worlds`, `prop-artist`, `godot-export`). Export to Godot as GLB. |
 | Music | `ACE-Music/ACE-Step-1.5` | Local and free. Clone, `uv sync`, `uv run acestep` (web UI). With ≤6 GB VRAM it runs the 2B turbo model only (LM off, INT8 + CPU offload). Downloads several GB. No GPU: the free web version at acemusic.ai. |
 | Pixel effects | `patch-gg/pixelfx` | 244 pixel-art effects plus a skill — 2D pixel-art games only. |

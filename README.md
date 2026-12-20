@@ -1,6 +1,6 @@
 # Godot Game Dev Coach — Studio Add-on (DLC)
 
-[![Version](https://img.shields.io/badge/version-1.0.0-blue)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.0.1-blue)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Requires](https://img.shields.io/badge/extends-godot--game--dev--coach-478cbf)](https://github.com/mzeynepsude/godot-game-dev-coach)
 
@@ -11,9 +11,13 @@ ana koçunun **isteğe bağlı Stüdyo eklentisidir (DLC)**.
 
 - **İlk oyununu yapıyorsan buna ihtiyacın yok** — yalnızca ana koç yeterlidir.
 - **Daha büyük bir 3D, hikâye odaklı veya çok aylı Godot 4 projesi** yönetiyorsan,
-  [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios)
-  (CCGS) kullanıyorsan ya da Blender / müzik / uzman ajan akışlarını koça
-  bağlamak istiyorsan bunu ana koçun üstüne kurabilirsin.
+  **Blender 3D / yerel müzik (ACE-Step) / piksel efekt / otomatik test** araçlarını
+  veya [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios)
+  (CCGS) akışını koça bağlamak istiyorsan bunu ana koçun üstüne kurabilirsin.
+- **Yalnızca Claude Code için değildir:** 3D (MCP for Blender + `blender-skills`),
+  müzik (`ACE-Step 1.5`), varlık üretimi (`godogen`, `pixelfx`), Playwright ve
+  uzman skill/ajan orkestrasyonu **hem Google Antigravity'de hem Claude Code'da**
+  çalışır. Yalnızca CCGS slash komutları ve `GodotPrompter` Claude Code'a özeldir.
 
 Kurduktan sonra yine sadece **"koç"** dersin; ana koç bu paketi görünce stüdyo
 kurallarını otomatik devreye alır.
@@ -45,16 +49,33 @@ An optional **Studio add-on (DLC)** for
   coach alone is lighter and easier to follow.
 - **Managing a larger 3D, story-heavy, or multi-month Godot 4 project?** Install
   this on top of the core coach to add:
-  1. **Claude Code Game Studios (CCGS) Studio Mode** — purpose-based routing across
-     the studio's 49 agents and 70+ commands, adopted vs. template folder-tree
-     protection, file ownership rules, and seamless switching between Claude Code
-     and Antigravity.
-  2. **Conductor Orchestration** — discovers installed specialist skills and agents,
-     briefs them with settled GDD/canon decisions and your `coach-notes.md`,
-     checks results, and plays itself only as a last resort.
-  3. **3D Art, Music & Pipeline Setup** — hardware/VRAM checks and setup steps for
-     MCP for Blender, `blender-skills`, `godogen`, ACE-Step 1.5, `GodotPrompter`,
-     `pixelfx`, and Playwright.
+  1. **3D Art, Music & Production Pipelines** — works in **both Antigravity and
+     Claude Code**: hardware/VRAM checks and setup for MCP for Blender
+     (`ahujasid/mcp-for-blender`), `blender-skills`, `godogen`, ACE-Step 1.5
+     music, `pixelfx`, and Playwright.
+  2. **Conductor Orchestration** — works in **both Antigravity and Claude Code**:
+     discovers installed specialist skills and agents, briefs them with settled
+     GDD/canon decisions and your `coach-notes.md`, checks results, and plays
+     itself only as a last resort.
+  3. **Claude Code Game Studios (CCGS) Studio Mode** — full slash-command/agent
+     support in Claude Code, plus a light stand-in mode in Antigravity on the
+     same project folder.
+
+### Core Coach vs. Studio Add-on — What Works Where?
+
+Core Godot 4 coding/scene skills (`godot-gdscript-patterns`, `godot-nodes-scenes`,
+`godot-signals-groups`, `godot-physics`, `godot-animation`, `godot-resources`,
+`godot-ui-control`, `game-feel`) and basic Godot MCP live in the **core coach**.
+External production pipelines and studio orchestration live here:
+
+| Tool / Feature | Antigravity | Claude Code | Notes |
+| :--- | :---: | :---: | :--- |
+| **MCP for Blender + `blender-skills`** | ✅ | ✅ | Works in Antigravity (`mcp_config.json`) and Claude Code |
+| **ACE-Step 1.5 (local/web music)** | ✅ | ✅ | Standalone local app or web UI (`acemusic.ai`) |
+| **Conductor (specialist skill/agent routing)** | ✅ | ✅ | Routes to installed skills/agents in either tool |
+| **`godogen`, `pixelfx`, `Playwright`** | ✅ | ✅ | Works in both tools |
+| **Claude Code Game Studios (CCGS)** | ⚠️ Light | ✅ Full | Created in Claude Code; same folder opens in Antigravity |
+| **`GodotPrompter`** | ❌ | ✅ | Claude Code plugin marketplace only |
 
 ### Installation
 
@@ -88,7 +109,7 @@ instructions and `plugin.json` metadata — no install scripts, hooks, or binari
 ## Credits
 
 - **Core Coach:** [godot-game-dev-coach](https://github.com/mzeynepsude/godot-game-dev-coach)
-- **Open-Source Ecosystem Referenced:** [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios), [GodotPrompter](https://github.com/jame581/GodotPrompter), [MCP for Blender](https://github.com/ahujasid/blender-mcp), [blender-skills](https://github.com/arjun988/blender-skills), [godogen](https://github.com/htdt/godogen), [ACE-Step 1.5](https://github.com/ACE-Music/ACE-Step-1.5), [pixelfx](https://github.com/patch-gg/pixelfx), and [Playwright](https://github.com/microsoft/playwright).
+- **Open-Source Ecosystem Referenced:** [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios), [GodotPrompter](https://github.com/jame581/GodotPrompter), [MCP for Blender](https://github.com/ahujasid/mcp-for-blender), [blender-skills](https://github.com/arjun988/blender-skills), [godogen](https://github.com/htdt/godogen), [ACE-Step 1.5](https://github.com/ACE-Music/ACE-Step-1.5), [pixelfx](https://github.com/patch-gg/pixelfx), and [Playwright](https://github.com/microsoft/playwright).
 
 ## License
 
