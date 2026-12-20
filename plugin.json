@@ -1,0 +1,17 @@
+{
+  "name": "godot-game-dev-coach-studio",
+  "displayName": "Godot Game Dev Coach — Studio Add-on",
+  "description": "Optional Studio DLC for Godot Game Dev Coach: Claude Code Game Studios (CCGS) integration, conductor-style specialist agent orchestration, and 3D/Blender/music pipelines for larger Godot 4 games.",
+  "version": "1.0.0",
+  "author": {
+    "name": "mzeynepsude",
+    "url": "https://github.com/mzeynepsude"
+  },
+  "repository": "https://github.com/mzeynepsude/godot-game-dev-coach-studio",
+  "homepage": "https://github.com/mzeynepsude/godot-game-dev-coach-studio",
+  "suggestedPrompts": [
+    "Set up Claude Code Game Studios for my 3D Godot game and coach me through using it",
+    "Which of my installed skills or studio agents should handle the next task?",
+    "Set up the 3D Blender and local music pipeline for my Godot 4 project"
+  ]
+}
