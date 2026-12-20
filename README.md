@@ -26,16 +26,16 @@ kurallarını otomatik devreye alır.
 
 Önce ana koçun kurulu olduğundan emin ol, sonra bunu ekle:
 
+**Claude Code** (önce [Node.js](https://nodejs.org) kurulu olmalı):
+
+```bash
+npx -y skills add mzeynepsude/godot-game-dev-coach-studio --agent claude-code -g -y
+```
+
 **Google Antigravity:**
 
 ```bash
 agy plugin install https://github.com/mzeynepsude/godot-game-dev-coach-studio
-```
-
-**Claude Code:**
-
-```bash
-npx -y skills add mzeynepsude/godot-game-dev-coach-studio --agent claude-code -g -y
 ```
 
 ---
@@ -68,29 +68,29 @@ Core Godot 4 coding/scene skills (`godot-gdscript-patterns`, `godot-nodes-scenes
 `godot-ui-control`, `game-feel`) and basic Godot MCP live in the **core coach**.
 External production pipelines and studio orchestration live here:
 
-| Tool / Feature | Antigravity | Claude Code | Notes |
+| Tool / Feature | Claude Code | Antigravity | Notes |
 | :--- | :---: | :---: | :--- |
-| **MCP for Blender + `blender-skills`** | ✅ | ✅ | Works in Antigravity (`mcp_config.json`) and Claude Code |
+| **MCP for Blender + `blender-skills`** | ✅ | ✅ | Works in Claude Code and Antigravity (`mcp_config.json`) |
 | **ACE-Step 1.5 (local/web music)** | ✅ | ✅ | Standalone local app or web UI (`acemusic.ai`) |
 | **Conductor (specialist skill/agent routing)** | ✅ | ✅ | Routes to installed skills/agents in either tool |
 | **`godogen`, `pixelfx`, `Playwright`** | ✅ | ✅ | Works in both tools |
-| **Claude Code Game Studios (CCGS)** | ⚠️ Light | ✅ Full | Created in Claude Code; same folder opens in Antigravity |
-| **`GodotPrompter`** | ❌ | ✅ | Claude Code plugin marketplace only |
+| **Claude Code Game Studios (CCGS)** | ✅ Full | ⚠️ Light | Created in Claude Code; same folder opens in Antigravity |
+| **`GodotPrompter`** | ✅ | ❌ | Claude Code plugin marketplace only |
 
 ### Installation
 
 Install the core coach first, then add this Studio add-on:
 
+**Claude Code** (install [Node.js](https://nodejs.org) first):
+
+```bash
+npx -y skills add mzeynepsude/godot-game-dev-coach-studio --agent claude-code -g -y
+```
+
 **Google Antigravity:**
 
 ```bash
 agy plugin install https://github.com/mzeynepsude/godot-game-dev-coach-studio
-```
-
-**Claude Code:**
-
-```bash
-npx -y skills add mzeynepsude/godot-game-dev-coach-studio --agent claude-code -g -y
 ```
 
 ---
