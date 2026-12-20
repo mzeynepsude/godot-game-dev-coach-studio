@@ -55,6 +55,34 @@ Offer these only when the game actually needs them:
 `WhiteTowerAI/ohmygame` and `ZSeven-W/dsh-game-studio` are standalone AI game
 studio apps; `rehan-remade/universal-modder` modifies existing PC games.
 
+## Recommended Free Blender Add-ons (Post-Update Checklist)
+
+When the user asks for Blender modeling add-ons or needs to restore them after a
+Blender update, point them to the printable 2-page PDFs in `docs/`:
+[English PDF](../../../docs/Blender-Recommended-Addons-Guide-EN.pdf) ·
+[Türkçe PDF](../../../docs/Blender-Onerilen-Eklentiler-Rehberi-TR.pdf).
+
+- **Built-in (`Edit → Preferences → Add-ons`):** **Node Wrangler** (PBR shader shortcuts, `Ctrl+Shift+T`), **Rigify** (character rigging).
+- **Official Blender Extensions (`Edit → Preferences → Get Extensions`):**
+  - [LoopTools](https://extensions.blender.org/add-ons/looptools/) — Circle, Flatten, Relax, Bridge edge-loop modeling tools.
+  - [F2](https://extensions.blender.org/add-ons/f2/) — fast face creation with `F` for low-poly & retopology.
+  - [Bool Tool](https://extensions.blender.org/add-ons/bool-tool/) — shortcut-driven boolean modeling for hard-surface & props.
+  - [Extra Mesh Objects](https://extensions.blender.org/add-ons/extra-mesh-objects/) — gears, pipes, rocks, single vertex, and extra mesh primitives.
+  - [Extra Curve Objects](https://extensions.blender.org/add-ons/extra-curve-objectes/) — spirals, profiles, arcs, and knots.
+  - [Collection Manager](https://extensions.blender.org/add-ons/collection-manager/) — scene collection & visibility management.
+  - [Magic UV](https://extensions.blender.org/add-ons/magic-uv/) — copy/paste UVs and world-scale UV matching.
+  - [Texel Density Checker](https://extensions.blender.org/add-ons/texel-density-checker/) — consistent texture resolution (px/cm) across game props.
+  - [Screencast Keys](https://extensions.blender.org/add-ons/screencast-keys/) — on-screen hotkey display for tutorials/recordings.
+- **External GitHub (`.zip` via `Install from Disk`):**
+  - [QuickSnap](https://github.com/JulienHeijmans/quicksnap) — fast Maya/3ds Max–style vertex/edge/origin snapping for modular level pieces.
+- **Optional External Asset Libraries & Version Manager** *(skip asset libraries if modeling from scratch to avoid distraction):*
+  - [BlenderKit](https://www.blenderkit.com/get-blenderkit/) — search and drop ready-made 3D models, materials, and HDRIs directly inside Blender.
+  - [Poly Haven Assets](https://github.com/Poly-Haven/polyhavenassets) — connects CC0 (royalty-free) PBR textures, HDRIs, and 3D models straight into Blender's Asset Browser.
+  - [Blender Launcher V2](https://github.com/Victor-IX/Blender-Launcher-V2) — optional standalone desktop app to manage multiple Blender versions side by side (not needed for beginners; useful if you want to keep an older version alongside a new update).
+  - [Blender Launcher V2](https://github.com/Victor-IX/Blender-Launcher-V2) — optional standalone desktop app to manage multiple Blender versions side by side (not needed for beginners; useful if you want to keep an older version alongside a new update).
+
+*Update tip:* Remind the user to click **Load X.X Settings** on the first launch of a new Blender version, prefer **Get Extensions** over old local `.zip` files (use the **Installed** filter or **Enabled Add-ons Only** to easily review/remove add-ons), and apply transforms (`Ctrl+A`) before exporting `.glb` for Godot 4.
+
 ## Documents in a Claude Code Game Studios project
 
 Do not create the core coach's `docs/` planning tree in a CCGS project. The

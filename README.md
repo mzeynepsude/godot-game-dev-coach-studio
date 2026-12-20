@@ -38,6 +38,9 @@ npx -y skills add mzeynepsude/godot-game-dev-coach-studio --agent claude-code -g
 agy plugin install https://github.com/mzeynepsude/godot-game-dev-coach-studio
 ```
 
+**Yazdırılabilir Rehber (PDF):**
+[Blender + Godot 4: Önerilen Ücretsiz Eklentiler Rehberi (TR PDF)](docs/Blender-Onerilen-Eklentiler-Rehberi-TR.pdf) — Blender güncellemesi sonrası eklentilerini hızlıca geri kurmak için tıklanabilir link listesi.
+
 ---
 
 ## 🇬🇧 English: What It Is & Who It's For
@@ -93,12 +96,16 @@ npx -y skills add mzeynepsude/godot-game-dev-coach-studio --agent claude-code -g
 agy plugin install https://github.com/mzeynepsude/godot-game-dev-coach-studio
 ```
 
+**Printable Guide (PDF):**
+[Blender + Godot 4: Recommended Free Add-ons Guide (EN PDF)](docs/Blender-Recommended-Addons-Guide-EN.pdf) — clickable checklist to restore essential free Blender add-ons after Blender updates.
+
 ---
 
 ## Security & Trust
 
 **This repository contains no executable code.** It ships only Markdown
-instructions and `plugin.json` metadata — no install scripts, hooks, or binaries.
+instructions, `plugin.json` metadata, and printable PDF guides — no install
+scripts, hooks, or binaries.
 
 - **Third-party pipelines.** The setup reference documents external tools
   (Claude Code Game Studios, MCP for Blender, `blender-skills`, `godogen`,
