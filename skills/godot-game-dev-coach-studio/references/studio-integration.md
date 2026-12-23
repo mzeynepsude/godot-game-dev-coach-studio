@@ -18,6 +18,19 @@ project from Claude Code; after that the same folder also opens in Antigravity
 (see *Without the studio's commands* below). Setup steps:
 [studio-pipeline-setup.md](./studio-pipeline-setup.md).
 
+**Set the engine first.** Since v1.3.0 the studio's quick path builds a *browser*
+game: with no engine set, "make me a game", `/start`, `/brainstorm` and
+`/next-step` lead to `/prototype`, which writes HTML and JavaScript, not Godot. So
+before any of them, look at `engine.name` in `project.yaml`. If it is empty or
+missing, say so and recommend `/setup-engine godot <version>`. With Godot set,
+`/prototype` makes a throwaway Godot prototype and offers the browser sketch only
+as an option; to skip the question, use `/prototype --path engine`. If the user
+wants a quick browser sketch, that is fine: say that it will be rebuilt in Godot.
+
+The studio now calls its agents, `team-*` commands and design documents "studio
+mode" and the quick path the light one. In this file "Studio mode" means coaching
+in any CCGS project.
+
 **In a CCGS project, keep coaching, and also help the user get good results from
 the studio.** It assumes some game development knowledge and has far more agents
 and commands than a newcomer can choose between. You bridge that gap.
@@ -52,9 +65,11 @@ it, even for one line; do not write it yourself first.
 | How it looks | görünüm, renk, stil, model, ışık; look, style, art | `art-director`, then the art tools in [tools-and-skills.md](./tools-and-skills.md) |
 | How it sounds | müzik, ses, efekt, ortam sesi; music, sound | `audio-director`, `sound-designer` |
 | Time, order and size of the work | plan, sprint, yetişir mi, çok mu büyük, sırada ne var; scope, schedule | `/sprint-plan`, `/sprint-status`, `/scope-check`, `/next-step`; hard calls: `producer` |
-| Testing | test, deneme planı, oyuncu denesin; QA, playtest | `/qa-plan`, `qa-lead` |
+| Is the idea fun? | deneyelim, prototip, hızlıca görelim; prototype, try it | `/prototype --path engine`, after the engine is set |
+| Testing | test, deneme planı, oyuncu denesin; QA, playtest | `/qa-plan`, `qa-lead`; notes from players: `/playtest-report` |
+| Finishing and sharing | bitirelim, ne çıkaralım, yayınlayalım; cut, finish, ship | what to leave out: `/cut` (needs `design/game-brief.md`), otherwise `/scope-check`; before release: `/release-checklist` |
 | The idea or the game's identity | fikir, konsept, nasıl bir oyun; idea, vision | `/brainstorm`, `/quick-design`, `/design-review`; identity: `creative-director` |
-| The studio's setup | motor, kurulum, başlangıç; engine, setup | `/start`, `/setup-engine godot <version>` |
+| The studio's setup | motor, kurulum, başlangıç; engine, setup | `/setup-engine godot <version>` first, then `/start` |
 
 - **The same word can have different purposes.** "Senaryo" may be lines to write
   (`writer`) or what happens next (`narrative-director`); "bekçi çalışmıyor" is a
@@ -62,7 +77,7 @@ it, even for one line; do not write it yourself first.
   readings are equally likely, ask one short question.
 - **Several purposes in one request:** split it and go in order, for example plot,
   then lines, then code. Say the order in one sentence.
-- **Nothing in the table fits:** search the descriptions in the project's
+- **Nothing in the table fits:** look in [ccgs-guide.md](./ccgs-guide.md), then search the descriptions in the project's
   `.claude/agents/` and `.claude/skills/` for the purpose. An empty row here never
   means that nobody can do it.
 - **Tell and go:** say in one sentence whom you are calling and why, then call.
@@ -88,6 +103,10 @@ separate project and changes over time. Names and paths here are the usual ones
 - **If a rule here disagrees with the studio's own files** (`CLAUDE.md`,
   `.claude/docs/`, `.claude/rules/`), theirs wins. In an adopted game, the game's
   own rules still come first (see the folder tree below).
+- **Check the version once per project:** compare `framework.version` in
+  `project.yaml` with the version above. If the project's is newer, read the
+  entries in between in its `CHANGELOG.md` for renamed commands and changed
+  defaults, and tell the user in one sentence if something here is out of date.
 - Read the copy in the project, not GitHub: it is the version the user really
   has. Updating the studio is the user's decision; its `UPGRADING.md` says how.
 
@@ -162,7 +181,7 @@ directory doc or ask.
 
 | Files | Who changes them |
 | :--- | :--- |
-| `project.yaml` | Only `/project-settings`, `/setup-engine`, `/start` |
+| `project.yaml` | Only the studio's commands: `/project-settings`, `/setup-engine`, `/start`, and `/cut` for the project's goal |
 | `.claude/**`, `CLAUDE.md` | Nobody in a normal session — they are the studio itself |
 | `production/sprint-status.yaml`, sprint files | `/sprint-plan`, `/sprint-status`, `/story-done` |
 | `design/gdd/**`, `design/game-brief.md` | The design commands; you may edit after asking, keeping their section layout |
