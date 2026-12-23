@@ -107,8 +107,15 @@ separate project and changes over time. Names and paths here are the usual ones
   `project.yaml` with the version above. If the project's is newer, read the
   entries in between in its `CHANGELOG.md` for renamed commands and changed
   defaults, and tell the user in one sentence if something here is out of date.
-- Read the copy in the project, not GitHub: it is the version the user really
-  has. Updating the studio is the user's decision; its `UPGRADING.md` says how.
+- **Project copy or GitHub?** To work in a project, read its own copy: only those
+  agents and commands can run, and it is the version the user really has. Read
+  GitHub (`https://github.com/Donchitos/Claude-Code-Game-Studios`, public) in two
+  cases: there is no studio project yet, or the user asks about a new version or an
+  update. Then compare the latest release with `framework.version`, say in one
+  sentence what a newer one would change for their game, and never suggest a
+  command that only the newer version has. No internet access: say so and go on
+  with the project's copy. Updating is the user's decision; the studio's
+  `UPGRADING.md` says how.
 
 - Each session: read `production/session-state/active.md`, `design/` and
   `production/` (in an adopted project also its own `handoff.md` and design
