@@ -4,6 +4,18 @@ All notable changes to this add-on are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+- **CCGS guide (`references/ccgs-guide.md`):** what each studio agent does, in English and Turkish, when to call it in a Godot game, and the commands by stage. Unity and Unreal agents are left out.
+
+### Changed
+- The coach reads the studio's GitHub repository when there is no studio project yet or the user asks about a new version; in a project, its own copy still decides.
+- The "read only that one file" rule is gone, as in the core coach.
+- **Checked against Claude Code Game Studios v1.3.0:** the coach now makes sure that Godot is set as the engine before `/start`, `/brainstorm` or `/prototype`, because without an engine the studio builds a browser game.
+- Added `/prototype`, `/playtest-report`, `/cut` and `/release-checklist` to the purpose table, and replaced the old name `/changelog` with `/write-changelog`.
+- The coach compares the project's studio version with the version these notes were checked against, and says so when they are out of date.
+
 ## [1.0.1] - 2026-12-20
 
 ### Changed

@@ -26,11 +26,13 @@ and continue helping with the studio request.
 
 ## Read the right file first
 
-When a row applies, read that file **before** acting, and only that one:
+When a row applies, read that file **before** acting. Read as many as the step needs,
+and no more. They are for you: the user hears the next step, not the contents:
 
 | When | Read |
 | :--- | :--- |
 | The project root has `project.yaml` and `.claude/agents/`, or the user asks about Claude Code Game Studios (CCGS) | [studio-integration.md](./references/studio-integration.md) |
+| The user asks who the studio's agents are, what one does or which commands exist ("ajanlar kim", "bu ajan ne yapar") | [ccgs-guide.md](./references/ccgs-guide.md) |
 | A step needs a specialist (writing, 3D, art, music, shaders, UI, architecture, review) or the user asks which skill/agent/addon to use | [tools-and-skills.md](./references/tools-and-skills.md) |
 | The user wants fresh/different ideas, is unsure between major design or architecture tradeoffs, or wants to stress-test a concept or GDD | [ideation-and-decisions.md](./references/ideation-and-decisions.md) |
 | Setting up CCGS, Blender MCP, `blender-skills`, `godogen`, ACE-Step, or checking studio document paths | [studio-pipeline-setup.md](./references/studio-pipeline-setup.md) |

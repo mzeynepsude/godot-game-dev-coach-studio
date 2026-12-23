@@ -38,7 +38,7 @@ Offer these only when the game actually needs them:
 
 | Need | Repository | How, and notes |
 | :--- | :--- | :--- |
-| Studio workflow | `Donchitos/Claude-Code-Game-Studios` | A project template, not a plugin: `git clone https://github.com/Donchitos/Claude-Code-Game-Studios.git <game-folder>`, open Claude Code **in that folder**, run `/setup-engine godot <version>`, then `/start`. Needs Python 3, and Git Bash on Windows for its hooks. For multi-month or team games; overkill for jams. |
+| Studio workflow | `Donchitos/Claude-Code-Game-Studios` | A project template, not a plugin: `git clone https://github.com/Donchitos/Claude-Code-Game-Studios.git <game-folder>`, open Claude Code **in that folder**, run `/setup-engine godot <version>` **first**, then `/start` (without an engine it leads to a browser game, not Godot). Needs Python 3, and Git Bash on Windows for its hooks. For multi-month or team games; overkill for jams. |
 | Engine traps & asset generation | `htdt/godogen` | Skills `engine-guide` and `asset-gen`: `npx skills add htdt/godogen`. Paid generation uses the user's own API keys as environment variables. |
 | 3D modeling in Blender | `ahujasid/mcp-for-blender` (MCP for Blender) | Needs Blender installed (the Steam copy works; do not install a second one). **Install Blender addon:** `uvx mcp-for-blender install-addon`, then in Blender press `N` → **MCP for Blender** → **Start MCP Server**. **Claude Code:** `claude mcp add blender uvx mcp-for-blender`. **Antigravity:** show the user this entry for their `mcp_config.json` (ask before editing): `{"mcpServers": {"blender": {"command": "uvx", "args": ["mcp-for-blender"]}}}`. Free models from Poly Haven, Sketchfab and Poly Pizza; AI-generated models through Meshy, Tripo or Hyper3D (API key or credits). |
 | Blender pipeline skills | `arjun988/blender-skills` | 95 skills under `.claude/skills/`; copy only what the game needs (e.g. `references`, `blender-director`, `fantasy-worlds`, `prop-artist`, `godot-export`). Export to Godot as GLB. |
@@ -91,7 +91,7 @@ studio has its own places:
 | :--- | :--- |
 | Now | `design/gdd/`, `design/game-brief.md`, `production/sprints/`, `production/session-state/active.md` |
 | Next | `production/milestones/`, `production/epics/` |
-| Past | Technical decisions with their reasons in `docs/architecture/` (ADRs), `production/retrospectives/`, `/changelog` for a version |
+| Past | Technical decisions with their reasons in `docs/architecture/` (ADRs), `production/retrospectives/`, `/write-changelog` for a version (`/changelog` before v1.3.0) |
 
 What CCGS lacks is a lasting day-by-day log with design decisions (`active.md`
 and `production/session-logs/` are not saved in Git). Keep one in
