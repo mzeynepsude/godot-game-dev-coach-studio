@@ -59,8 +59,8 @@ studio apps; `rehan-remade/universal-modder` modifies existing PC games.
 
 When the user asks for Blender modeling add-ons or needs to restore them after a
 Blender update, point them to the printable 2-page PDFs in `docs/`:
-[English PDF](../../../docs/Blender-Recommended-Addons-Guide-EN.pdf) ·
-[Türkçe PDF](../../../docs/Blender-Onerilen-Eklentiler-Rehberi-TR.pdf).
+[English PDF](https://github.com/mzeynepsude/godot-game-dev-coach-studio/blob/main/docs/Blender-Recommended-Addons-Guide-EN.pdf) ·
+[Türkçe PDF](https://github.com/mzeynepsude/godot-game-dev-coach-studio/blob/main/docs/Blender-Onerilen-Eklentiler-Rehberi-TR.pdf).
 
 - **Built-in (`Edit → Preferences → Add-ons`):** **Node Wrangler** (PBR shader shortcuts, `Ctrl+Shift+T`), **Rigify** (character rigging).
 - **Official Blender Extensions (`Edit → Preferences → Get Extensions`):**
@@ -79,7 +79,6 @@ Blender update, point them to the printable 2-page PDFs in `docs/`:
   - [BlenderKit](https://www.blenderkit.com/get-blenderkit/) — search and drop ready-made 3D models, materials, and HDRIs directly inside Blender.
   - [Poly Haven Assets](https://github.com/Poly-Haven/polyhavenassets) — connects CC0 (royalty-free) PBR textures, HDRIs, and 3D models straight into Blender's Asset Browser.
   - [Blender Launcher V2](https://github.com/Victor-IX/Blender-Launcher-V2) — optional standalone desktop app to manage multiple Blender versions side by side (not needed for beginners; useful if you want to keep an older version alongside a new update).
-  - [Blender Launcher V2](https://github.com/Victor-IX/Blender-Launcher-V2) — optional standalone desktop app to manage multiple Blender versions side by side (not needed for beginners; useful if you want to keep an older version alongside a new update).
 
 *Update tip:* Remind the user to click **Load X.X Settings** on the first launch of a new Blender version, prefer **Get Extensions** over old local `.zip` files (use the **Installed** filter or **Enabled Add-ons Only** to easily review/remove add-ons), and apply transforms (`Ctrl+A`) before exporting `.glb` for Godot 4.
 
@@ -95,8 +94,10 @@ studio has its own places:
 | Past | Technical decisions with their reasons in `docs/architecture/` (ADRs), `production/retrospectives/`, `/changelog` for a version |
 
 What CCGS lacks is a lasting day-by-day log with design decisions (`active.md`
-and `production/session-logs/` are not saved in Git). Ask once whether to keep
-one in `production/devlog.md`, using the core coach's development log format.
+and `production/session-logs/` are not saved in Git). Keep one in
+`production/devlog.md`, as in every project: the core coach adds the day's entry
+at each closing and starts the log if there is none. Where it lives and how an
+entry looks: the core coach's `project-documents.md`.
 For a technical decision that has an ADR, write only a link to it.
 
 ## Closing a session in Studio mode
