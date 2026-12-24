@@ -7,7 +7,7 @@ All notable changes to this add-on are documented here. The format follows
 ## [Unreleased]
 
 ### Added
-- **Mixamo:** when to use Adobe's free ready-made animations, the steps into Godot, and the licence limits.
+- **Mixamo:** when to use Adobe's free ready-made animations, the steps into Godot, and the licence limits. Also in the Turkish and English Blender PDFs.
 - **CCGS guide (`references/ccgs-guide.md`):** what each studio agent does, in English and Turkish, when to call it in a Godot game, and the commands by stage. Unity and Unreal agents are left out.
 
 ### Changed
