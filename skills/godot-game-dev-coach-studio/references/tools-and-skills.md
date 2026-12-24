@@ -33,7 +33,9 @@ installed specialist does better, and do not copy its content into your own file
 
 A specialist's instructions do not cancel your promises: the user decides about
 the game, you ask before writing, installing, paying, committing or pushing, and
-you say only what was really done.
+you say only what was really done. The one exception is closing a session, where
+the core coach commits, pushes and opens a PR without a separate question; a merge
+still needs a yes.
 
 **Nobody here fits?** Say so, then look outside: first the sources in
 [studio-pipeline-setup.md](./studio-pipeline-setup.md), then `find-skills` or

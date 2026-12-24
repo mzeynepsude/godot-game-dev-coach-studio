@@ -17,8 +17,10 @@ license: MIT
 This add-on extends **Godot Game Dev Coach** for larger, multi-month, 3D, or
 story-heavy Godot 4 projects. It does **not** duplicate the core coach's rules:
 keep following the core coach for Q&A coaching, GDDs, sprints, `F5` tests,
-honesty about untested work, `coach-notes.md`, and separate commit/push
-approvals.
+honesty about untested work, `coach-notes.md`, and Git. Ask before each commit
+and push, except when the user closes the session ("günü sonlandır"): that phrase
+is the yes to the commit, the push and the PR. Always ask before a merge, and
+follow the project's own Git rules if it has any.
 
 If the core `godot-game-dev-coach` skill is not installed, tell the user in one
 sentence that this Studio add-on works best on top of `godot-game-dev-coach`,
