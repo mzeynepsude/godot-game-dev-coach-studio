@@ -10,7 +10,7 @@ Bu paket, [**Godot Game Dev Coach**](https://github.com/mzeynepsude/godot-game-d
 ana koçunun **isteğe bağlı Stüdyo eklentisidir (DLC)**.
 
 - **İlk oyununu yapıyorsan buna ihtiyacın yok** — yalnızca ana koç yeterlidir.
-- **Daha büyük bir 3D, hikâye odaklı veya çok aylı Godot 4 projesi** yönetiyorsan,
+- **Daha büyük bir 3D, hikâye odaklı veya çok aylı Godot 4 projesi** (4.8 ile uyumlu) yönetiyorsan,
   **Blender 3D / yerel müzik (ACE-Step) / piksel efekt / otomatik test** araçlarını
   veya [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios)
   (CCGS) akışını koça bağlamak istiyorsan bunu ana koçun üstüne kurabilirsin.
@@ -50,7 +50,7 @@ An optional **Studio add-on (DLC)** for
 
 - **Making your first game or a jam prototype?** You do not need this — the core
   coach alone is lighter and easier to follow.
-- **Managing a larger 3D, story-heavy, or multi-month Godot 4 project?** Install
+- **Managing a larger 3D, story-heavy, or multi-month Godot 4 project (4.8 included)?** Install
   this on top of the core coach to add:
   1. **3D Art, Music & Production Pipelines** — works in **both Antigravity and
      Claude Code**: hardware/VRAM checks and setup for MCP for Blender
