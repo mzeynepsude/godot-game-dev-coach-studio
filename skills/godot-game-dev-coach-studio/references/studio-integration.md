@@ -27,6 +27,18 @@ missing, say so and recommend `/setup-engine godot <version>`. With Godot set,
 as an option; to skip the question, use `/prototype --path engine`. If the user
 wants a quick browser sketch, that is fine: say that it will be rebuilt in Godot.
 
+**Godot 4.8 and the studio.** Studio v1.3.0 ships Godot notes for **4.7** in
+`docs/engine-reference/godot/` (checked 2026-12-24), so its agents may not know what 4.8
+changed. Compare `VERSION.md` there with `config/features` in `project.godot`:
+
+- New project: `/setup-engine godot 4.8`. A game moving from 4.7:
+  `/setup-engine upgrade 4.7 4.8`. Notes out of date: `/setup-engine refresh`. These
+  commands update the notes; look at `VERSION.md` afterwards.
+- Until the notes match the project, add the matching lines from the core coach's
+  `references/godot-versions.md` to the brief of every agent that writes or reviews code.
+- Do not edit the studio's engine notes by hand without a yes, and do not upgrade the
+  game only to match them.
+
 The studio now calls its agents, `team-*` commands and design documents "studio
 mode" and the quick path the light one. In this file "Studio mode" means coaching
 in any CCGS project.
