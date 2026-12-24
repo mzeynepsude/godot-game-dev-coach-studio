@@ -118,8 +118,8 @@ separate project and changes over time. Names and paths here are the usual ones
   `UPGRADING.md` says how.
 
 - Each session: read `production/session-state/active.md`, `design/` and
-  `production/` (in an adopted project also its own `handoff.md` and design
-  sources), say where they left off, glance at `/next-step`, then
+  `production/` (in an adopted project also its own design sources, and an older
+  `handoff.md` if there is one; `active.md` is the current note), say where they left off, glance at `/next-step`, then
   recommend **one** step from the user's goal with a one-sentence why.
 - Closing a session → **Closing a session** in the core coach's
   `session-management.md` and [studio-pipeline-setup.md](./studio-pipeline-setup.md), using the studio's own
@@ -128,7 +128,7 @@ separate project and changes over time. Names and paths here are the usual ones
 - Use its paths instead of `docs/`: GDD in `design/gdd/` (`game-concept.md`)
   and `design/game-brief.md`; roadmap in `production/`; sprints in
   `production/sprints/sprint-NNN.md` + `production/sprint-status.yaml`; the
-  handoff in `production/session-state/active.md`. There `docs/` holds
+  session note in `production/session-state/active.md`. There `docs/` holds
   technical docs only. Past, now and next, and the one log the studio lacks:
   [studio-pipeline-setup.md](./studio-pipeline-setup.md).
 - Its rules win over yours: ask "May I write this to …?" before writing, keep
@@ -192,7 +192,7 @@ directory doc or ask.
 | `.claude/**`, `CLAUDE.md` | Nobody in a normal session — they are the studio itself |
 | `production/sprint-status.yaml`, sprint files | `/sprint-plan`, `/sprint-status`, `/story-done` |
 | `design/gdd/**`, `design/game-brief.md` | The design commands; you may edit after asking, keeping their section layout |
-| `production/session-state/active.md` | Two regions: **overwrite** the `CHECKPOINT` block on every update (keep it to about 25 lines, keep its markers); **append** to the notes below it, never rewriting or deleting them |
+| `production/session-state/active.md` | The small `STATUS` block on top (Epic, Feature, Task) is the studio's own: keep it and update it. Then two regions: **overwrite** the `CHECKPOINT` block on every update (keep it to about 25 lines, keep its markers); **append** to the notes below it, never rewriting or deleting them |
 | Code root, scenes, `assets/**`, test root (`src/**` in a template project; the existing folders in an adopted one) | You or the studio agents, after "May I write this to …?" |
 
 Before writing any file, check whether a command owns it; if so, run that

@@ -10,6 +10,7 @@ All notable changes to this add-on are documented here. The format follows
 - **CCGS guide (`references/ccgs-guide.md`):** what each studio agent does, in English and Turkish, when to call it in a Godot game, and the commands by stage. Unity and Unreal agents are left out.
 
 ### Changed
+- **Always on in a CCGS project:** the add-on applies to every message there, not only to messages about the studio. Simple questions are still answered directly, without an agent.
 - The coach reads the studio's GitHub repository when there is no studio project yet or the user asks about a new version; in a project, its own copy still decides.
 - The "read only that one file" rule is gone, as in the core coach.
 - **Checked against Claude Code Game Studios v1.3.0:** the coach now makes sure that Godot is set as the engine before `/start`, `/brainstorm` or `/prototype`, because without an engine the studio builds a browser game.
