@@ -26,6 +26,15 @@ If the core `godot-game-dev-coach` skill is not installed, tell the user in one
 sentence that this Studio add-on works best on top of `godot-game-dev-coach`,
 and continue helping with the studio request.
 
+## Always on in a CCGS project
+
+If the project root has `project.yaml` and `.claude/agents/`, this add-on applies to
+**every** message in that project, not only to messages about the studio. Read
+[studio-integration.md](./references/studio-integration.md) before your first answer. Then
+look for the studio agent or command that fits the step and use it. For a simple question
+or a one-line fix, answer directly: no agent is needed. The session note is always
+`production/session-state/active.md`.
+
 ## Read the right file first
 
 When a row applies, read that file **before** acting. Read as many as the step needs,
