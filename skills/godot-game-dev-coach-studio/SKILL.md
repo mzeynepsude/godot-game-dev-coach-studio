@@ -12,7 +12,7 @@ license: MIT
 
 # Godot Game Dev Coach — Studio Add-on (DLC)
 
-*Version 1.0.1 · MIT License · Optional add-on for [godot-game-dev-coach](https://github.com/mzeynepsude/godot-game-dev-coach)*
+*Version 1.1.0 · MIT License · Optional add-on for [godot-game-dev-coach](https://github.com/mzeynepsude/godot-game-dev-coach)*
 
 This add-on extends **Godot Game Dev Coach** for larger, multi-month, 3D, or
 story-heavy Godot 4 projects. It does **not** duplicate the core coach's rules:
