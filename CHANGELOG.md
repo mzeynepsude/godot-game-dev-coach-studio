@@ -16,6 +16,9 @@ All notable changes to this add-on are documented here. The format follows
 - Added `/prototype`, `/playtest-report`, `/cut` and `/release-checklist` to the purpose table, and replaced the old name `/changelog` with `/write-changelog`.
 - The coach compares the project's studio version with the version these notes were checked against, and says so when they are out of date.
 
+### Fixed
+- **Same Git rule as the core coach:** closing a session is the yes to the commit, the push and the PR; a merge still needs its own yes. Before, this add-on asked for separate approvals and contradicted the core coach.
+
 ## [1.0.1] - 2026-12-20
 
 ### Changed
