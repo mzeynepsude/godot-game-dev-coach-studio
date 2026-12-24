@@ -1,6 +1,6 @@
 # Godot Game Dev Coach — Studio Add-on (DLC)
 
-[![Version](https://img.shields.io/badge/version-1.0.1-blue)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.1.0-blue)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Requires](https://img.shields.io/badge/extends-godot--game--dev--coach-478cbf)](https://github.com/mzeynepsude/godot-game-dev-coach)
 
