@@ -42,6 +42,7 @@ Offer these only when the game actually needs them:
 | Engine traps & asset generation | `htdt/godogen` | Skills `engine-guide` and `asset-gen`: `npx skills add htdt/godogen`. Paid generation uses the user's own API keys as environment variables. |
 | 3D modeling in Blender | `ahujasid/mcp-for-blender` (MCP for Blender) | Needs Blender installed (the Steam copy works; do not install a second one). **Install Blender addon:** `uvx mcp-for-blender install-addon`, then in Blender press `N` → **MCP for Blender** → **Start MCP Server**. **Claude Code:** `claude mcp add blender uvx mcp-for-blender`. **Antigravity:** show the user this entry for their `mcp_config.json` (ask before editing): `{"mcpServers": {"blender": {"command": "uvx", "args": ["mcp-for-blender"]}}}`. Free models from Poly Haven, Sketchfab and Poly Pizza; AI-generated models through Meshy, Tripo or Hyper3D (API key or credits). |
 | Blender pipeline skills | `arjun988/blender-skills` | 95 skills under `.claude/skills/`; copy only what the game needs (e.g. `references`, `blender-director`, `fantasy-worlds`, `prop-artist`, `godot-export`). Export to Godot as GLB. |
+| Ready-made character animations | [Mixamo](https://www.mixamo.com) (Adobe website, not a repository) | Walk, run, jump, dance and more, plus an automatic rig for a two-legged character. Free with an Adobe ID. See **Mixamo** below. |
 | Music | `ACE-Music/ACE-Step-1.5` | Local and free. Clone, `uv sync`, `uv run acestep` (web UI). With ≤6 GB VRAM it runs the 2B turbo model only (LM off, INT8 + CPU offload). Downloads several GB. No GPU: the free web version at acemusic.ai. |
 | Pixel effects | `patch-gg/pixelfx` | 244 pixel-art effects plus a skill — 2D pixel-art games only. |
 | Automated play-testing | `microsoft/playwright` | Lets the assistant open and test a game in the browser; mainly for web exports. |
@@ -54,6 +55,36 @@ Offer these only when the game actually needs them:
 (browser games), `dimforge/rapier` (Rust/JS physics; Godot has its own).
 `WhiteTowerAI/ohmygame` and `ZSeven-W/dsh-game-studio` are standalone AI game
 studio apps; `rehan-remade/universal-modder` modifies existing PC games.
+
+## Mixamo: ready-made animations for a humanoid character
+
+Offer it first when a **two-legged, human-shaped** character needs common moves: it is
+faster than animating by hand. Not for animals, creatures with wings, tails or extra
+limbs, or a story-specific gesture: use the `rigging` and `animation` skills there.
+
+The user does the website part, because it needs their own Adobe account:
+
+1. Sign in at [mixamo.com](https://www.mixamo.com), upload the character as FBX and place
+   the markers for the automatic rig. A clear T-pose, without large hair, a cape or loose
+   clothes, works best.
+2. Pick a move. For walking and running tick **In Place** if it is offered, so that the
+   code moves the character and not the animation.
+3. Download FBX: the character once **with skin**, every other move **without skin**.
+4. Clean up in Blender if needed (scale, names) and export as GLB, or import the FBX into
+   Godot directly.
+5. In Godot's advanced import settings select the `Skeleton3D`, make a new `BoneMap` with
+   `SkeletonProfileHumanoid`, and check that no bone is marked red or magenta. Do the same
+   for every file, so that the moves fit one skeleton
+   ([Godot guide](https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/retargeting_3d_skeletons.html)).
+6. Try **one** move in the game with `F5` before downloading the rest.
+
+**Licence, checked on 2026-12-24:** Adobe's FAQ allows royalty-free use in personal and
+commercial games. The raw character and animation files may not be shared as files or as
+an asset pack. So warn before they are committed to a **public** GitHub repository: use a
+private one or keep them out of Git. It is not offered to Enterprise and Federated IDs or
+to accounts from China. It is a free service without support that may change: keep a
+backup of downloaded files and look at the
+[current FAQ](https://helpx.adobe.com/creative-cloud/faq/mixamo-faq.html) before a release.
 
 ## Recommended Free Blender Add-ons (Post-Update Checklist)
 
