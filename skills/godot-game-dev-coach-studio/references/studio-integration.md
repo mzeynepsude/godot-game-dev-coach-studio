@@ -189,7 +189,7 @@ directory doc or ask.
 | Files | Who changes them |
 | :--- | :--- |
 | `project.yaml` | Only the studio's commands: `/project-settings`, `/setup-engine`, `/start`, and `/cut` for the project's goal |
-| `.claude/**`, `CLAUDE.md` | Nobody in a normal session — they are the studio itself |
+| `.claude/**`, `CLAUDE.md` | Nobody in a normal session — they are the studio itself. One exception: after a yes, the core coach's short "Game coach" note at the end of `CLAUDE.md`; after a studio update, check that it is still there |
 | `production/sprint-status.yaml`, sprint files | `/sprint-plan`, `/sprint-status`, `/story-done` |
 | `design/gdd/**`, `design/game-brief.md` | The design commands; you may edit after asking, keeping their section layout |
 | `production/session-state/active.md` | The small `STATUS` block on top (Epic, Feature, Task) is the studio's own: keep it and update it. Then two regions: **overwrite** the `CHECKPOINT` block on every update (keep it to about 25 lines, keep its markers); **append** to the notes below it, never rewriting or deleting them |
