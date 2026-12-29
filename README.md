@@ -116,6 +116,8 @@ scripts, hooks, or binaries.
 ## Credits
 
 - **Core Coach:** [godot-game-dev-coach](https://github.com/mzeynepsude/godot-game-dev-coach)
+- **Studio, 3D and music tool list:** started from a list of 20 game repositories shared by [@melekvibes_tr](https://www.instagram.com/melekvibes_tr/) on [Instagram](https://www.instagram.com/p/Dg2Y3Ksz1QY/); each one was then checked for Godot.
+- **Visual upgrade guide:** inspired by a 12-step video by [@cizirt](https://www.instagram.com/cizirt/) on Instagram; rewritten for Godot.
 - **Open-Source Ecosystem Referenced:** [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios), [GodotPrompter](https://github.com/jame581/GodotPrompter), [MCP for Blender](https://github.com/ahujasid/mcp-for-blender), [blender-skills](https://github.com/arjun988/blender-skills), [godogen](https://github.com/htdt/godogen), [ACE-Step 1.5](https://github.com/ACE-Music/ACE-Step-1.5), [pixelfx](https://github.com/patch-gg/pixelfx), and [Playwright](https://github.com/microsoft/playwright).
 
 ## License

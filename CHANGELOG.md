@@ -6,6 +6,12 @@ All notable changes to this add-on are documented here. The format follows
 
 ## [Unreleased]
 
+### Added
+- **Visual upgrade guide (`references/visual-upgrade.md`):** when a 3D scene looks plain, the coach finds the missing step out of twelve, from shape to colour, and applies one at a time with a before/after picture. Includes the Godot 4.8 settings and which renderer supports what. Inspired by a video by [@cizirt](https://www.instagram.com/cizirt/).
+
+### Changed
+- **Credits:** the README now names [@melekvibes_tr](https://www.instagram.com/melekvibes_tr/), whose list of game repositories the studio tool list started from.
+
 ## [1.1.0] - 2026-12-24
 
 ### Added
