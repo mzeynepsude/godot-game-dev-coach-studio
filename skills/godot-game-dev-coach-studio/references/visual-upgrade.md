@@ -11,12 +11,12 @@ look at the result, then go on.
 1. **Is it fun yet?** If the mechanic is not proven with placeholders, say so and
    suggest that first. The user decides.
 2. **Which look?** Read the style in the GDD, or ask. Realistic is one choice. A
-   low-poly or stylized game usually skips step 4 and keeps step 5 simple.
+   low-poly or stylized game usually skips step 5 and keeps step 6 simple.
 3. **Which renderer and target device?** Check `project.godot` and see the table
    below. A web game always runs on Compatibility.
 4. **Take a "before" picture** from a fixed camera in the running game. If you
    cannot take one, ask the user for a screenshot. Name the two or three steps
-   that would change this scene most; do not recite all twelve.
+   that would change this scene most; do not recite all sixteen.
 
 ## The steps, in order
 
@@ -27,15 +27,19 @@ Shape first, then material, light, air, and colour last.
 | 1 | Displacement | Water or ground is flat as paper | Vertex shader on a mesh with enough subdivisions. The material's **Height** setting is only a depth illusion |
 | 2 | Real models | The silhouette does not say what the object is | Blender → `.glb`; call a modeling specialist ([tools-and-skills.md](./tools-and-skills.md)) |
 | 3 | Instancing | The scene is empty | `MultiMeshInstance3D` with varied size and rotation. One MultiMesh is drawn whole or not at all, so split large areas |
-| 4 | Normal map | Surfaces look like smooth plastic | `StandardMaterial3D` → Normal Map |
-| 5 | PBR values | Cloth, stone and metal look alike | `StandardMaterial3D` → Albedo, Roughness, Metallic |
-| 6 | Shadows | Objects seem to float | `DirectionalLight3D` → Shadow. Blurry: lower Max Distance |
-| 7 | Ambient occlusion | Corners and contact points are too bright | `WorldEnvironment` → SSAO |
-| 8 | HDRI sky | The sky is one flat colour | `WorldEnvironment` → Sky → `PanoramaSkyMaterial`. Turn the sun light to match the sun in the picture |
-| 9 | Distance haze | Far hills are as sharp as near rocks | `WorldEnvironment` → Fog, with Aerial Perspective and Sun Scatter |
-| 10 | Particles | Movement leaves no trace | `GPUParticles3D`, only where things touch |
-| 11 | Bloom | Lamps and sun look dull | `WorldEnvironment` → Glow. Everything glows: raise HDR Threshold |
-| 12 | Colour grading | All is in place but the colours do not belong together | `WorldEnvironment` → Adjustments |
+| 4 | Procedural texture | A road, wall or floor is one flat colour | `NoiseTexture2D` with Seamless on, as the albedo or roughness texture; or a shader |
+| 5 | Normal map | Surfaces look like smooth plastic | `StandardMaterial3D` → Normal Map |
+| 6 | PBR values | Cloth, stone and metal look alike | `StandardMaterial3D` → Albedo, Roughness, Metallic |
+| 7 | Shadows | Objects seem to float | `DirectionalLight3D` → Shadow. Blurry: lower Max Distance |
+| 8 | Ambient occlusion | Corners and contact points are too bright | `WorldEnvironment` → SSAO |
+| 9 | HDRI sky | The sky is one flat colour | `WorldEnvironment` → Sky → `PanoramaSkyMaterial`. Turn the sun light to match the sun in the picture |
+| 10 | Emissive | Windows, signs or crystals look dull at night | `StandardMaterial3D` → Emission. It does not light its surroundings without VoxelGI or SDFGI: add an `OmniLight3D` or `SpotLight3D` |
+| 11 | Reflections | A wet or shiny floor looks matt | Low Roughness first, then `ReflectionProbe`; in Forward+ also `WorldEnvironment` → SSR |
+| 12 | Distance haze | Far hills are as sharp as near rocks | `WorldEnvironment` → Fog, with Aerial Perspective and Sun Scatter |
+| 13 | Volumetric fog | Lamp or window light leaves no trace in the air | `WorldEnvironment` → Volumetric Fog, Forward+ only |
+| 14 | Particles | Movement leaves no trace | `GPUParticles3D`, only where things touch |
+| 15 | Bloom | Lamps and sun look dull | `WorldEnvironment` → Glow. Everything glows: raise HDR Threshold |
+| 16 | Colour grading | All is in place but the colours do not belong together | `WorldEnvironment` → Adjustments |
 
 ## What makes a step look right
 
@@ -47,6 +51,10 @@ Shape first, then material, light, air, and colour last.
   roughness a little, so that no surface is perfectly even. Wet is shiny, cloth is matt.
 - **Ambient occlusion:** only creases and contact points darken. If open surfaces
   look dirty, lower it.
+- **Emissive:** only real light sources glow. If everything glows, nothing stands out.
+- **Reflections:** SSR shows only what is on the screen, so keep a `ReflectionProbe`
+  for the rest. Puddles look better than a floor that is wet everywhere.
+- **Volumetric fog:** keep it thin; the player must still see the way.
 - **Particles:** more with speed, and they fade out softly.
 - **Colour grading:** slightly cool shadows and warm lights are a common start.
   Check that skin and the main character keep their colour.
@@ -58,6 +66,8 @@ Shape first, then material, light, air, and colour last.
 | SSAO | Yes | No | Yes, simplified (since 4.6) |
 | Fog | Yes | Yes | Yes |
 | Volumetric Fog | Yes | No | No |
+| SSR | Yes | No | No |
+| ReflectionProbe | Yes | Yes, up to 8 per mesh | Yes, up to 2 per mesh |
 | Glow | Yes | Yes, looks different | Yes, fewer settings |
 | Adjustments | Yes | Yes | Yes |
 
@@ -71,7 +81,7 @@ Shape first, then material, light, air, and colour last.
 - Before you call it finished, the user watches the scene **moving** (`F5`):
   flicker, objects inside each other, things that float.
 
-Do not use steps 11 and 12 to hide a weak model or an empty scene.
+Do not use steps 15 and 16 to hide a weak model or an empty scene.
 
-*Inspired by a 12-step video by [@cizirt](https://www.instagram.com/cizirt/) on
-Instagram; rewritten for Godot.*
+*Inspired by Instagram videos by [@cizirt](https://www.instagram.com/cizirt/) and
+[@dablabs.ai](https://www.instagram.com/dablabs.ai/); rewritten for Godot.*

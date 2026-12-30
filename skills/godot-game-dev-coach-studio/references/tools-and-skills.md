@@ -60,6 +60,7 @@ A reminder, not a limit: names change, and what is installed decides.
 | Greybox is fun, real 3D models are needed | `blender-director` to plan; then `prop-artist`, `environment-artist`, `vegetation-artist`, `creature-artist` or `character-artist` |
 | A two-legged character needs common moves (walk, run, jump, dance), "hazır hareket", "Mixamo" | Mixamo, a free website: [studio-pipeline-setup.md](./studio-pipeline-setup.md#mixamo-ready-made-animations-for-a-humanoid-character) |
 | Any other model needs to move | `rigging`, then `animation` (both in Blender); `godot-animation` to play it in the game |
+| The character has animations but looks stiff or its feet slide | [movement-upgrade.md](./movement-upgrade.md) to name the fault; then `animation` for the clip or `godot-animation` for the game |
 | A model is ready for the game | `godot-export` (the Blender one, GLB); `collision-proxy`, `lod-pipeline` or `asset-optimization` if it is heavy |
 | 2D art, icons, sound effects, voice lines, or a model from a picture | `asset-gen` |
 | A scene has a settled mood and needs music | ACE-Step 1.5 (local, free) |
