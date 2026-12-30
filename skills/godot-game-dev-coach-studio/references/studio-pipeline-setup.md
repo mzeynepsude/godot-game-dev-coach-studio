@@ -30,7 +30,7 @@ studio workflows live here:
 Run `nvidia-smi` to see the GPU and its VRAM before suggesting any local AI
 model. `microsoft/TRELLIS.2` (image → 3D) needs a 24 GB NVIDIA GPU;
 `htdt/godogen_assets` targets 12 GB on Linux. On smaller GPUs, use free asset
-libraries (Kenney, Poly Pizza, Quaternius) or cloud generation instead.
+libraries (Kenney, Poly Pizza, Quaternius) or cloud generation (may be paid) instead.
 
 ## Optional Studio, 3D & Music Tools
 
@@ -39,8 +39,8 @@ Offer these only when the game actually needs them:
 | Need | Repository | How, and notes |
 | :--- | :--- | :--- |
 | Studio workflow | `Donchitos/Claude-Code-Game-Studios` | A project template, not a plugin: `git clone https://github.com/Donchitos/Claude-Code-Game-Studios.git <game-folder>`, open Claude Code **in that folder**, run `/setup-engine godot <version>` **first**, then `/start` (without an engine it leads to a browser game, not Godot). Needs Python 3, and Git Bash on Windows for its hooks. For multi-month or team games; overkill for jams. |
-| Engine traps & asset generation | `htdt/godogen` | Skills `engine-guide` and `asset-gen`: `npx skills add htdt/godogen`. Paid generation uses the user's own API keys as environment variables. |
-| 3D modeling in Blender | `ahujasid/mcp-for-blender` (MCP for Blender) | Needs Blender installed (the Steam copy works; do not install a second one). **Install Blender addon:** `uvx mcp-for-blender install-addon`, then in Blender press `N` → **MCP for Blender** → **Start MCP Server**. **Claude Code:** `claude mcp add blender uvx mcp-for-blender`. **Antigravity:** show the user this entry for their `mcp_config.json` (ask before editing): `{"mcpServers": {"blender": {"command": "uvx", "args": ["mcp-for-blender"]}}}`. Free models from Poly Haven, Sketchfab and Poly Pizza; AI-generated models through Meshy, Tripo or Hyper3D (API key or credits). |
+| Engine traps & asset generation | `htdt/godogen` | Skills `engine-guide` and `asset-gen`: `npx skills add htdt/godogen`. **`asset-gen` may be paid:** generation uses the user's own API keys as environment variables. |
+| 3D modeling in Blender | `ahujasid/mcp-for-blender` (MCP for Blender) | Needs Blender installed (the Steam copy works; do not install a second one). **Install Blender addon:** `uvx mcp-for-blender install-addon`, then in Blender press `N` → **MCP for Blender** → **Start MCP Server**. **Claude Code:** `claude mcp add blender uvx mcp-for-blender`. **Antigravity:** show the user this entry for their `mcp_config.json` (ask before editing): `{"mcpServers": {"blender": {"command": "uvx", "args": ["mcp-for-blender"]}}}`. Free models from Poly Haven, Sketchfab and Poly Pizza; AI-generated models through Meshy, Tripo or Hyper3D (**may be paid:** API key or credits). |
 | Blender pipeline skills | `arjun988/blender-skills` | 95 skills under `.claude/skills/`; copy only what the game needs (e.g. `references`, `blender-director`, `fantasy-worlds`, `prop-artist`, `godot-export`). Export to Godot as GLB. |
 | Ready-made character animations | [Mixamo](https://www.mixamo.com) (Adobe website, not a repository) | Walk, run, jump, dance and more, plus an automatic rig for a two-legged character. Free with an Adobe ID. See **Mixamo** below. |
 | Music | `ACE-Music/ACE-Step-1.5` | Local and free. Clone, `uv sync`, `uv run acestep` (web UI). With ≤6 GB VRAM it runs the 2B turbo model only (LM off, INT8 + CPU offload). Downloads several GB. No GPU: the free web version at acemusic.ai. |

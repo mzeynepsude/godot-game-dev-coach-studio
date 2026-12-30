@@ -62,7 +62,7 @@ A reminder, not a limit: names change, and what is installed decides.
 | Any other model needs to move | `rigging`, then `animation` (both in Blender); `godot-animation` to play it in the game |
 | The character has animations but looks stiff or its feet slide | [movement-upgrade.md](./movement-upgrade.md) to name the fault; then `animation` for the clip or `godot-animation` for the game |
 | A model is ready for the game | `godot-export` (the Blender one, GLB); `collision-proxy`, `lod-pipeline` or `asset-optimization` if it is heavy |
-| 2D art, icons, sound effects, voice lines, or a model from a picture | `asset-gen` |
+| 2D art, icons, sound effects, voice lines, or a model from a picture | `asset-gen` (may be paid) |
 | A scene has a settled mood and needs music | ACE-Step 1.5 (local, free) |
 | A mechanic works but feels flat | `game-feel` |
 | Menus or the HUD need work | `godot-ui-control` |
@@ -96,7 +96,8 @@ still open in P0, then help.
   missing one, name the source from
   [studio-pipeline-setup.md](./studio-pipeline-setup.md)
   and ask before installing.
-- **Cost first:** say when a step uses a paid API or credits, and get a yes
+- **Cost first:** write "may be paid" ("ücretli olabilir") next to every tool you suggest
+  that can cost money. Say when a step uses a paid API or credits, and get a yes
   before the first paid call. Prefer the free or local way when it is good enough.
 - **Finish in the game:** put the result in the project's asset folders, note
   its source and license, and look at it in Godot with `F5`.
