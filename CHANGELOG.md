@@ -6,6 +6,9 @@ All notable changes to this add-on are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+- Tools that can cost money are marked "may be paid", and the coach says so when it suggests one.
+
 ### Added
 - **Movement upgrade guide (`references/movement-upgrade.md`):** when a 3D character looks stiff, the coach names the fault out of fifteen, says whether the clip or the game needs the fix, and gives the Godot 4.8 node. Says which terms have no ready-made node. Inspired by a video by [@ali.builds.things](https://www.instagram.com/ali.builds.things/).
 - **Visual upgrade guide:** four more steps, now sixteen: procedural texture, emissive, reflections and volumetric fog, with their renderer limits (Godot 4.8 docs). Inspired by videos by [@dablabs.ai](https://www.instagram.com/dablabs.ai/).
