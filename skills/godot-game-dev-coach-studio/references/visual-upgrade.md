@@ -83,5 +83,18 @@ Shape first, then material, light, air, and colour last.
 
 Do not use steps 15 and 16 to hide a weak model or an empty scene.
 
-*Inspired by Instagram videos by [@cizirt](https://www.instagram.com/cizirt/) and
-[@dablabs.ai](https://www.instagram.com/dablabs.ai/); rewritten for Godot.*
+## Also exists, but not a step
+
+Terms the user may meet in videos. Explain them when asked; do not suggest them
+for every game.
+
+| Term | What it does | In Godot 4.8 |
+| :--- | :--- | :--- |
+| Motion blur | Fast things smear, so speed is felt | We found no ready-made setting in the docs. It needs an add-on or a custom shader. Give the player an off switch: it makes some people feel sick |
+| Spline animation | Something moves along a drawn curve: a fish shoal, a dragon, a camera | Ready-made: `Path3D` with a `PathFollow3D` child; animate its Progress |
+| Speed ramping | A moment slows down, then speeds up | In the game: `Engine.time_scale`, kept above 0; sound does not slow with it. In a trailer: in the video editor |
+| Rain | Falling drops set the mood | `GPUParticles3D` that follows the camera, with a wet floor from step 11 |
+
+*Inspired by Instagram videos by [@cizirt](https://www.instagram.com/cizirt/),
+[@dablabs.ai](https://www.instagram.com/dablabs.ai/) and
+[@beco.cs1](https://www.instagram.com/beco.cs1/); rewritten for Godot.*

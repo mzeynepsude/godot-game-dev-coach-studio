@@ -12,6 +12,7 @@ All notable changes to this add-on are documented here. The format follows
 ### Added
 - **Movement upgrade guide (`references/movement-upgrade.md`):** when a 3D character looks stiff, the coach names the fault out of fifteen, says whether the clip or the game needs the fix, and gives the Godot 4.8 node. Says which terms have no ready-made node. Inspired by a video by [@ali.builds.things](https://www.instagram.com/ali.builds.things/).
 - **Visual upgrade guide:** four more steps, now sixteen: procedural texture, emissive, reflections and volumetric fog, with their renderer limits (Godot 4.8 docs). Inspired by videos by [@dablabs.ai](https://www.instagram.com/dablabs.ai/).
+- **Visual upgrade guide, "Also exists":** motion blur, spline animation, speed ramping and rain, with what Godot has for each and what it lacks. Inspired by a video by [@beco.cs1](https://www.instagram.com/beco.cs1/).
 
 ## [1.2.0] - 2026-12-29
 
